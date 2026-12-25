@@ -1,0 +1,12 @@
+[submodule "toml.h"]
+	path = toml.h
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/toml.h
+[submodule "table.h"]
+	path = table.h
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/table.h
+[submodule "fs.h"]
+	path = fs.h
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/fs.h
+[submodule "help.h"]
+	path = help.h
+	url = ssh://git@codeberg.org/Vaishnav-Sabari-Girish/help.h
